@@ -1,3 +1,15 @@
-Register here to get access to the github repository as well as internet access.
+## Hadoop Distributors 
 
-https://docs.google.com/forms/u/0/d/1F2TXGGK_Ure0bTEoeeavuO1jsTK9cb509y8IsTdTTLE
+* Hortonworks: http://hortonworks.com/
+
+* Cloudera: http://www.cloudera.com/
+
+* MapR: https://www.mapr.com/
+
+## Hadoop Sandboxes
+
+* Hortonworks Sandbox: http://hortonworks.com/products/sandbox/
+
+* Cloudera Quickstart VM: http://www.cloudera.com/downloads/quickstart_vms/5-7.html
+
+* MapR Sandbox: https://www.mapr.com/products/mapr-sandbox-hadoop
