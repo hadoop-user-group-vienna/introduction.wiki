@@ -13,3 +13,7 @@
 * Cloudera Quickstart VM: http://www.cloudera.com/downloads/quickstart_vms/5-7.html
 
 * MapR Sandbox: https://www.mapr.com/products/mapr-sandbox-hadoop
+
+## Data Links
+
+* https://github.com/hackreduce/Hackathon/wiki/Datasets
