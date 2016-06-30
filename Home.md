@@ -43,9 +43,7 @@ Data Routing and transformations. Reads from a variety of distributed data nodes
 
 ### Oozie
 
-Hard to use, weird to write
-
-Job Scheduler with XML syntax, triggers services like PIG, Hive, etc. at a certain time
+Hard to use, weird to write. Job Scheduler and Coordinator with XML syntax; triggers services like PIG, Hive, etc. at a certain time or on a certain event. Better use an abstraction on top, such as Falcon or Hue.
 
 ### Falcon
 
