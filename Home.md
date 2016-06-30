@@ -39,7 +39,7 @@ Events are triggered, when data arrives in Kafka, does computations, stores it t
 
 ### NiFi
 
-Data Routing and transformations
+Data Routing and transformations. Reads from a variety of distributed data nodes; a client process runs in the background of the host with a file watcher and sends the update to a connector. Many connectors are supported. NiFi can also pull data from remote hosts. 
 
 ### Oozie
 
@@ -53,7 +53,7 @@ Abstraction on Oozie, because XML is ugly; it has a nice user interface (Falcon 
 
 ### Sqoop
 
-Query relational database and put into HDFS
+Ingest batch data from a relational databases into HDFS.
 
 ### Atlas
 
@@ -74,6 +74,14 @@ Quorum based meta data management system
 * tracks the availability of name nodes and checks which is the active one
 * integrates with Kafka, to manage the topics (channels) of the queue per node
 * integrates with HBase, Solr, etc.
+
+### Flume
+
+Stream log files from a data source into HBase and other services.
+
+### Kassandra
+
+Column-based Key Value Store, find the data with a row key and attach as many columns as you want. In general, HBase is used for consistency, while Kassandra is used for availability; but both are very similar in performance.
 
 ## Hadoop Distributions
 
