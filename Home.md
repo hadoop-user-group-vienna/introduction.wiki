@@ -2,6 +2,9 @@
 
 ## The Hadoop Ecosystem
 
+Overview of Big Data Projects
+![Big Data Landscape 2016](http://mattturck.com/wp-content/uploads/2016/03/Big-Data-Landscape-2016-v18-FINAL.png)
+
 ### Hadoop
 
 * HDFS (we can store all our files in the distributed filesystem)
