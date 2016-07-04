@@ -65,6 +65,9 @@ REST API Gateway for applications in the Hadoop ecosystem
 
 distributed indexing, replication and search engine
 
+### ElasticSearch
+
+
 ### Zookeeper
 
 Quorum based meta data management system
@@ -77,9 +80,9 @@ Quorum based meta data management system
 
 Stream log files from a data source into HBase and other services.
 
-### Kassandra
+### Cassandra
 
-Column-based Key Value Store, find the data with a row key and attach as many columns as you want. In general, HBase is used for consistency, while Kassandra is used for availability; but both are very similar in performance.
+Column-based Key Value Store, find the data with a row key and attach as many columns as you want. In general, HBase is used for consistency, while Cassandra is used for availability; but both are very similar in performance.
 
 ## Hadoop Distributions
 
